@@ -1,0 +1,11 @@
+.pio/
+build/
+.vscode/
+__pycache__/
+*.pyc
+*.elf
+*.map
+.DS_Store
+Thumbs.db
+backup/*.bin
+firmware/include/secrets.h
